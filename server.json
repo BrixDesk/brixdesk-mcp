@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.brixdesk/brixdesk",
+  "title": "BrixDesk",
+  "description": "Immobilien-ERP für Fix & Flip & Buy & Hold (DE): Deals, Kalkulation, Baustelle, Exit & Bestand.",
+  "version": "2.1.0",
+  "websiteUrl": "https://brixdesk.de/",
+  "repository": {
+    "url": "https://github.com/BrixDesk/brixdesk-mcp",
+    "source": "github",
+    "id": "1509114227"
+  },
+  "icons": [
+    {
+      "src": "https://brixdesk.de/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.brixdesk.de/api/mcp"
+    }
+  ]
+}
