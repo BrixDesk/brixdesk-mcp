@@ -3,7 +3,7 @@
   "name": "de.brixdesk/brixdesk",
   "title": "BrixDesk",
   "description": "Immobilien-ERP für Fix & Flip & Buy & Hold (DE): Deals, Kalkulation, Baustelle, Exit & Bestand.",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "websiteUrl": "https://brixdesk.de/",
   "repository": {
     "url": "https://github.com/BrixDesk/brixdesk-mcp",
